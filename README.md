@@ -82,6 +82,3 @@
 [![Email](https://img.shields.io/badge/Email-novickii.sergei.nure%40gmail.com-red?style=flat&logo=gmail&logoColor=white)](mailto:novickii.sergei.nure@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sergik776-blue?style=flat&logo=linkedin)](https://linkedin.com/in/sergik776)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0005--5458--0244-green?style=flat&logo=orcid)](https://orcid.org/0009-0005-5458-0244)
-
----
-*"Simplicity is the ultimate sophistication"* — Leonardo da Vinci
