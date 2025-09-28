@@ -2,6 +2,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-sergik776-blue?style=flat&logo=github)](https://github.com/sergik776)  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sergik776-blue?style=flat&logo=linkedin)](https://linkedin.com/in/sergik776)  
+[![Telegram](https://img.shields.io/badge/Telegram-%40sergik776-26A5E4?style=flat&logo=telegram&logoColor=white)](https://t.me/sergik776)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0005--5458--0244-green?style=flat&logo=orcid)](https://orcid.org/0009-0005-5458-0244)  
 [![Location](https://img.shields.io/badge/📍-Finland-lightgray)](#)
 
@@ -80,5 +81,7 @@
 ## 📫 Contact Me
 
 [![Email](https://img.shields.io/badge/Email-novickii.sergei.nure%40gmail.com-red?style=flat&logo=gmail&logoColor=white)](mailto:novickii.sergei.nure@gmail.com)
+[![Telegram](https://img.shields.io/badge/Telegram-%40sergik776-26A5E4?style=flat&logo=telegram&logoColor=white)](https://t.me/sergik776)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sergik776-blue?style=flat&logo=linkedin)](https://linkedin.com/in/sergik776)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0005--5458--0244-green?style=flat&logo=orcid)](https://orcid.org/0009-0005-5458-0244)
+
